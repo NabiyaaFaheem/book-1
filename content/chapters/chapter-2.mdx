@@ -1,0 +1,15 @@
+---
+title: "Architecture Patterns for AI-Native Systems"
+---
+
+# Architecture Patterns for AI-Native Systems
+
+## The Foundation Layer
+
+Building AI-Native systems requires a robust foundation layer that can handle the unique demands of AI workloads. This includes specialized data pipelines, model serving infrastructure, and observability tools that can monitor both traditional metrics and AI-specific indicators like model drift and data skew.
+
+The foundation layer must also support the iterative nature of AI development, allowing for rapid experimentation and model updates without disrupting the overall system stability. This often involves implementing sophisticated caching strategies and versioning systems for both models and datasets.
+
+## Service-Oriented AI Architecture
+
+Service-oriented architecture takes on new meaning in AI-Native systems. Rather than simply decomposing functionality into services, AI-Native architectures must consider how to distribute AI workloads across services while maintaining coherence and performance. This includes decisions about where to perform inference, how to cache model results, and how to handle model updates across distributed systems.

@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+.next/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# Environment variables
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Secrets
+secrets/
+*.secret
+
+# Database
+*.db
+*.db-journal
+
+# NPM
+npm-debug.log*
+node_modules/
+jspm_packages/
+
+# Yarn
+yarn-error.log*
+.yarn-integrity
+node_modules/
+.yarn-cache
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# Build outputs
+*.min.js
+*.min.css
